@@ -30,7 +30,10 @@ Any free static host works. The folder to upload is this `web` folder, as it is.
 - If the iPhone reloads the page while the camera is open, the app goes back to the visit form; the last photo may need taking again.
 
 ## Updating
-Change the files, raise `VERSION` in both `sw.js` and `app.js`, and upload again. Phones get the new version the next time the app is opened with internet.
+Live at **https://rajkabade.github.io/ebuild-sales/** (repository `rajkabade/ebuild-sales`; this folder is that repository).
+Change the files, raise `VERSION` in both `sw.js` and `app.js`, then from this folder:
+`git add -A`, `git commit -m "what changed"`, `git push`. GitHub publishes it within a minute or two.
+Phones get the new version the next time the app is opened with internet.
 
 ## Trying it on this computer
 `node drive/fake-server.mjs` (from the `app` folder), then open http://localhost:8790. It runs the real `Code.gs` against an imitation of
